@@ -1,0 +1,7 @@
+# Archivos compilados
+*.class
+# Archivos IDE
+.vscode/
+.idea/
+# Otros
+.DS_Store
